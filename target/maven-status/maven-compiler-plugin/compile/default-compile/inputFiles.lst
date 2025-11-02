@@ -1,0 +1,13 @@
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/Application.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/StreamLambdaHandler.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/config/DynamoDbConfig.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/controller/OrderController.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/controller/PingController.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/controller/ProductController.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/entity/Order.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/entity/OrderItem.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/entity/Product.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/repo/OrderRepo.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/repo/ProductRepo.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/service/OrderService.java
+/Users/ankit.upadhye/Documents/Eclipse/eclipse_workspace/DynamoDBWithLambda/src/main/java/com/lambda/demo/service/ProductService.java
